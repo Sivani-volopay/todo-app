@@ -20,6 +20,21 @@ gem "solid_cache"
 gem "solid_queue"
 gem "solid_cable"
 
+# For authentication
+gem 'devise'
+gem 'devise_token_auth'
+
+# For authorization
+gem 'pundit'
+
+# For testing
+group :development, :test do
+  gem 'rspec-rails'
+  gem 'factory_bot_rails'
+  gem 'faker'
+end
+
+
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
 
